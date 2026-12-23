@@ -21,7 +21,7 @@ the vertical axis on the inner display, `NavigationSplitView` list/detail
 screens, and adaptive grids that grow from one to two columns with the available
 width. The web client shares the same Worker, groups and cent allocations.
 
-[Join the TestFlight beta](https://testflight.apple.com/join/YX8W6bCx) · [Contribute](#contributing) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Release and signing](docs/TESTFLIGHT.md) · [Simulator audit](docs/USABILITY.md) · [Screenshot gallery](screenshots/README.md)
+[Join the TestFlight beta](https://testflight.apple.com/join/YX8W6bCx) · [Contribute](#contributing) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Release and signing](docs/TESTFLIGHT.md) · [Simulator audit](docs/USABILITY.md) · [Screenshot gallery](screenshots/README.md) · [Security policy](SECURITY.md)
 
 <p>
   <img src="screenshots/split-drilldown/ios-member-light.png" width="205" alt="Harris’s charges on the Buenos Aires Trip">
