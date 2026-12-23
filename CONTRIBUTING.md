@@ -20,6 +20,8 @@ approach before you spend a weekend on it. Comment on an issue to claim it.
 
 ## Set up
 
+The Worker needs Node 22, so install it before running `npm ci --prefix worker`.
+
 You don't need any of our accounts or keys. The README's
 [Contributing section](README.md#contributing) has the full walkthrough. Short
 version, on a Mac with Xcode, [XcodeGen](https://github.com/yonaskolb/XcodeGen)
